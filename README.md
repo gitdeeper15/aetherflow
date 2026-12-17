@@ -24,7 +24,7 @@
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://python.org)
 
 <!-- Website -->
-[![Website](https://img.shields.io/badge/Website-aetherflow--site.netlify.app-success)](https://aetherflow-site.netlify.app)
+[![Website](https://img.shields.io/badge/Website-gitdeeper15.github.io%2Faetherflow-success)](https://gitdeeper15.github.io/aetherflow/)
 
 <!-- Release -->
 [![Record ID](https://img.shields.io/badge/Record%20ID-AETHERFLOW--01-informational)](https://doi.org/10.5281/zenodo.23979129)
@@ -294,7 +294,8 @@ pointers, which AetherGit's changeset tuple provides.
 | **PyPI** | https://pypi.org/project/aetherflow/ | Python package | ✅ **Published** |
 | **Zenodo** | https://doi.org/10.5281/zenodo.23979129 | Citable DOI, paper archive | ✅ Published |
 | **OSF** | https://doi.org/10.17605/OSF.IO/92Y3W | Registration | ✅ Published |
-| **Website** | https://aetherflow-site.netlify.app | Live documentation | ✅ Active |
+| **Website (primary)** | https://gitdeeper15.github.io/aetherflow/ | GitHub Pages (primary) | ✅ Active |
+| **Website (backup)** | https://aetherflow-site.netlify.app/ | Netlify (backup) | ✅ Active |
 | **ORCID** | https://orcid.org/0009-0003-8903-0029 | Author identity | ✅ Active |
 
 ---
@@ -437,7 +438,8 @@ Samir Baladi
 · 🟦 Codeberg: https://codeberg.org/gitdeeper15/aetherflow
 · 🪣 Bitbucket: https://bitbucket.org/gitdeeper15/aetherflow
 · 🐝 PyPI: https://pypi.org/project/aetherflow/
-· 🌐 Official Site: https://aetherflow-site.netlify.app
+· 🌐 Official Site (primary): https://gitdeeper15.github.io/aetherflow/
+· 🌐 Official Site (backup): https://aetherflow-site.netlify.app/
 
 ---
 
@@ -470,4 +472,5 @@ AetherFlow — Initial Program Manuscript v2.0.0
 Zenodo: https://doi.org/10.5281/zenodo.23979129
 OSF: https://doi.org/10.17605/OSF.IO/92Y3W
 PyPI: https://pypi.org/project/aetherflow/
-Official Site: https://aetherflow-site.netlify.app
+Official Site (primary): https://gitdeeper15.github.io/aetherflow/
+Official Site (backup): https://aetherflow-site.netlify.app/
